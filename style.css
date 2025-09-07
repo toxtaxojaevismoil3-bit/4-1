@@ -1,0 +1,111 @@
+body{
+    background-color: black;
+}
+.boxot{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 30px;
+}
+.boxbola{
+    background-color: red;
+    width: 300px;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+}
+
+
+@media screen and (max-width: 1364px) {
+    body{
+        background-color: yellow;
+    }
+    .boxot{
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+    .boxbola{
+        background-color: blue;
+        width: 300px;
+        height: 300px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 30px;
+    }
+}
+
+
+@media screen and (max-width: 1264px) {
+    body{
+        background-color: red;
+    }
+    .boxot{
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+    .boxbola{
+        background-color: black;
+        width: 300px;
+        height: 300px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 30px;
+        color: white;
+    }
+}
+@media screen and (max-width: 1164px) {
+    body{
+        background-color: yellow;
+    }
+    .boxot{
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+    .boxbola{
+        background-color: blue;
+        width: 300px;
+        height: 300px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 30px;
+    }
+}
+@media screen and (max-width: 810px) {
+    body{
+        background-color: purple;
+    }
+    .boxot{
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-evenly;
+        gap: 30px;
+        flex-wrap: wrap;
+    }
+    .boxbola{
+        background-color: salmon;
+        width: 300px;
+        height: 300px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 30px;
+    }
+}
